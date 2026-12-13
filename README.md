@@ -128,7 +128,7 @@ More details: `docs/risk-scoring.md`
 ### Analysis History
 ![Analysis History](screenshots/05-analysis-history.png)
 
-## 7. Project Structure
+## 8. Project Structure
 
 ```text
 DevPulse/
@@ -162,14 +162,14 @@ DevPulse/
 └── README.md
 ```
 
-## 8. Prerequisites
+## 9. Prerequisites
 
 - Node.js 18 or later
 - npm
 - MongoDB running locally
 - Visual Studio Code (recommended)
 
-## 9. Installation and Setup
+## 10. Installation and Setup
 
 Clone the repository:
 
@@ -206,7 +206,7 @@ MONGODB_URI=mongodb://127.0.0.1:27017/devpulse
 
 Ensure MongoDB is running before starting the backend.
 
-## 10. Running the Application
+## 11. Running the Application
 
 ### Start the Backend
 
@@ -234,7 +234,7 @@ Open the Vite URL:
 
 For Windows PowerShell, use `npm.cmd` instead of `npm` if PowerShell blocks npm scripts.
 
-## 11. Testing and Verification
+## 12. Testing and Verification
 
 Run backend tests:
 
@@ -264,7 +264,7 @@ The verification included:
 - Saving analysis reports to MongoDB.
 - Viewing analysis history and individual reports.
 
-## 12. CodeZero AI Development Experience
+## 13. CodeZero AI Development Experience
 
 The CodeZero VS Code extension was used during development to assist with implementation, debugging, testing, and code organization.
 
@@ -303,7 +303,7 @@ The CodeZero VS Code extension was used during development to assist with implem
 - **Independent verification:** Ran both applications locally, submitted sample files through the browser, checked analysis results, and verified saved reports.
 - **Outcome:** Successfully verified the end-to-end application workflow.
 
-## 13. Known Limitations
+## 14. Known Limitations
 
 - Currently supports JavaScript and TypeScript source files.
 - Analyzes static ES module imports and re-exports.
@@ -313,7 +313,7 @@ The CodeZero VS Code extension was used during development to assist with implem
 - Risk scoring is rule-based and is not an AI/ML defect prediction model.
 - Results indicate potential impact and testing priorities, not guaranteed defects.
 
-## 14. Future Enhancements
+## 15. Future Enhancements
 
 - GitHub repository integration.
 - Support for additional dependency patterns.
@@ -321,7 +321,7 @@ The CodeZero VS Code extension was used during development to assist with implem
 - Historical risk trend analysis.
 - Additional programming language support.
 
-## 15. Author
+## 16. Author
 
 **Navyashree R N**
 
@@ -329,6 +329,6 @@ MCA Student
 
 Dayananda Sagar University, Bengaluru
 
-## 16. GitHub Repository
+## 17. GitHub Repository
 
 https://github.com/navyashreern11/DevPulse
