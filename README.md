@@ -111,6 +111,22 @@ The total score is capped at 100.
 The score estimates the potential impact of a change and helps prioritize testing. It does not predict actual software defects.
 
 More details: `docs/risk-scoring.md`
+## 7. Application Screenshots
+
+### Dashboard
+![DevPulse Dashboard](screenshots/01-dashboard.png)
+
+### Analyze Change
+![Analyze Impact](screenshots/02-analyze-impact.png)
+
+### Dependency Graph
+![Dependency Graph](screenshots/03-dependency-graph.png)
+
+### Risk Assessment and Testing Checklist
+![Risk Assessment](screenshots/04-risk-assessment.png)
+
+### Analysis History
+![Analysis History](screenshots/05-analysis-history.png)
 
 ## 7. Project Structure
 
